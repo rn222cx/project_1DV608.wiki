@@ -6,8 +6,8 @@
 
 ## Vision
 
-GameTube är en spel application där du kan spela online spel samt ladda upp dina egna eller andras spel.
-Visionen med GameTube är enkel, att efterlikna YouTube fast med online spel istället för videoklipp.
+GameTube är en spel applikation där du kan spela online spel samt ladda upp dina egna eller andras spel.
+Visionen med GameTube är enkel, att efterlikna YouTube fast med online spel istället för video klipp.
 De typer av spel som är tänkt att kunna spela är swf(flash) samt unity3d.
 
 ## Funktionella krav
@@ -32,7 +32,7 @@ De typer av spel som är tänkt att kunna spela är swf(flash) samt unity3d.
 6. Fyller i och skicka formuläret.
 7. Användaren blir informerad att spelet har lagts till
 
-##### Alternativ senario.
+##### Alternativ scenario.
 * 4b. Användaren anger fel uppgifter och blir informerad av felet.
 * 7b. Användaren anger fel uppgifter och blir informerad av felet.
 
