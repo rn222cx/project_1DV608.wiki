@@ -1,5 +1,3 @@
-Welcome to the project_1DV608 wiki!
-
 # GameTube
 
 
