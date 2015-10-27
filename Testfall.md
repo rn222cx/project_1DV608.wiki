@@ -53,6 +53,7 @@ Sida med gratis nedladdningsbara spel [http://www.crazymonkeygames.com/download.
 
 ### Output
 * Game successfully added
+
 ![testfall](https://github.com/rn222cx/project_1DV608/blob/master/testfallsbilder/GameAdded.png)
 
 ## Testfall 6, Spela spelet
@@ -67,7 +68,9 @@ Sida med gratis nedladdningsbara spel [http://www.crazymonkeygames.com/download.
 ## Testfall 7, 404
 
 ### Input
-Navigera till * Navigera till [http://45.55.147.164/game](http://45.55.147.164/game/Denhärsidanfinnsinte)
+Navigera till * Navigera till [http://45.55.147.164/game/Denhärsidanfinnsinte](http://45.55.147.164/game/Denhärsidanfinnsinte)
 
 ### Output
 * 404 Pacman
+
+![testfall](https://github.com/rn222cx/project_1DV608/blob/master/testfallsbilder/404.png)
