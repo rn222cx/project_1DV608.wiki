@@ -2,6 +2,7 @@
 
 
 * [Sida för testkörning](http://45.55.147.164/game/)
+* [Testfall](Testfall)
 * [Demonstrations film](https://www.screenmailer.com/v/68a9gZe8Fa1ew8w)
 
 ## Vision
