@@ -63,3 +63,11 @@ Sida med gratis nedladdningsbara spel [http://www.crazymonkeygames.com/download.
 
 ### Output
 * Spelet körs (För att köra unity spel i chrome krävs NPAPI aktiverat)
+
+## Testfall 7, 404
+
+### Input
+Navigera till * Navigera till [http://45.55.147.164/game](http://45.55.147.164/game/Denhärsidanfinnsinte)
+
+### Output
+* 404 Pacman
