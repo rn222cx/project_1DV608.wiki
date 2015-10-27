@@ -52,6 +52,7 @@ Sida med gratis nedladdningsbara spel [http://www.crazymonkeygames.com/download.
 * Klicka på submit
 
 ### Output
+* Game successfully added
 ![testfall](https://github.com/rn222cx/project_1DV608/blob/master/testfallsbilder/GameAdded.png)
 
 ## Testfall 6, Spela spelet
